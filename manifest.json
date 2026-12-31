@@ -1,0 +1,22 @@
+{
+  "name": "منصة البرمجة",
+  "short_name": "منصة البرمجة",
+  "description": "لغات البرمجة • اللغة العربية • مواقع سريعة • مشاهد ثلاثية الأبعاد",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#3b82f6",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    { "src": "./icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icon.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "./apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ],
+  "shortcuts": [
+    { "name": "اللغة العربية", "url": "./arabic-language", "icons": [{ "src": "./favicon-32x32.png", "sizes": "32x32" }] },
+    { "name": "مواقع سريعة", "url": "./fast-sites", "icons": [{ "src": "./favicon-32x32.png", "sizes": "32x32" }] },
+    { "name": "ثلاثي الأبعاد", "url": "./3d-builder", "icons": [{ "src": "./favicon-32x32.png", "sizes": "32x32" }] }
+  ]
+}

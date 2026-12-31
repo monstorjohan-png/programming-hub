@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Flanguage\u002F[id]","\u002Fplacement\u002F[lang]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
